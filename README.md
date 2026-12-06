@@ -1,8 +1,8 @@
 # Sunday 6 December 2026 — The World in One Day
 
-[![make.fun competition](https://make.fun/api/competitions/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/badge)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
-[![make.fun rank](https://make.fun/api/competitions/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/rank-badge)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
-[![make.fun reward](https://make.fun/api/competitions/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/reward-badge)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
+[![make.fun · u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/azkamahvin88/news-image-20261206-ops/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/azkamahvin88/news-image-20261206-ops/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
 
 Sum up the world's news of Sunday 6 December 2026 in one image: a
 one-page newspaper front page, 1024×1024, drawn by `draw.py` (PIL +
